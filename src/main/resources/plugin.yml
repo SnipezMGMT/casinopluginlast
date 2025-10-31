@@ -1,0 +1,12 @@
+name: SnipezCasino
+version: 1.2
+main: com.aidean.casinoplugin.CasinoPlugin
+api-version: '1.20'
+author: Snipez
+description: Premium Minecraft casino plugin with Slots, Roulette, Blackjack, Baccarat, Keno, and Coinflip - All playable through the casino menu!
+depend: [Vault]
+
+commands:
+  casino:
+    description: Open the casino menu - play all games here!
+    usage: /casino

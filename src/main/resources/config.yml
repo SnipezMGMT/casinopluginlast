@@ -1,0 +1,34 @@
+# SnipezCasino Configuration File
+# Edit these values to customize your casino experience
+
+# Economy Settings
+economy:
+  rakeback-rate: 3.0  # Percentage of losses returned (3% = 0.03)
+  rakeback-cooldown-hours: 24  # Hours between rakeback claims
+
+# Sound Settings
+sounds:
+  enabled: true
+  volume: 1.0  # Sound volume (0.0 to 1.0)
+
+# Case Battle Settings
+case-battles:
+  basic-case-price: 50.0
+  premium-case-price: 150.0
+  elite-case-price: 500.0
+  
+# Leaderboard Settings
+leaderboard:
+  refresh-interval-seconds: 300  # How often to refresh leaderboard (5 minutes)
+  display-count: 10  # Number of top players to show
+
+# Balance Display Settings
+balance-display:
+  enabled: true
+  update-interval-seconds: 1  # How often to update action bar balance
+
+# Player Shop Settings
+player-shops:
+  enabled: true
+  max-items-per-shop: 27  # Maximum items a player can list in their shop
+  listing-fee: 10.0  # Cost to list an item for sale
